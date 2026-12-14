@@ -4,10 +4,8 @@ Date reviewed: 2026-12-14
 
 ## Local Obsidian material
 
-- Existing workspace vault: `10_Code/Apps/2026-12-11_grow-and-bake/referenz/roblox-obsidian-vault/` in the Claude-Projekte workspace.
-- Read its `README.md`, `AGENTS.md`, `10 Reference Workflows/Reference Driven Roblox Workflow.md`, and `Research Coverage and Next Additions.md`.
-- Relevant note groups include 3D Assets and Models, Blender and Roblox modeling/export, materials/PBR, performance budgets, third-party asset intake, visual references, and evidence/testing. It contains a separately attributed LihFolk V2 collection; that material is not copied into this skill package.
-- This local vault already combines broad Roblox and Blender-to-Roblox knowledge. The skill instructs future runs to locate and query it selectively rather than duplicate or ingest the entire vault.
+- Consulted an existing Roblox-focused Obsidian vault. Its notes cover 3D assets, Blender-to-Studio modeling and export, environments, materials and PBR, performance budgets, third-party asset review, visual references, and evidence/testing. The vault also contains attributed third-party material; none of its notes or assets are copied into this skill package.
+- The skill recommends that future runs locate an available vault and search only the relevant topics rather than duplicate or ingest an entire vault. No Obsidian files were changed while preparing this package.
 
 ## Public Obsidian vaults and workflows
 
